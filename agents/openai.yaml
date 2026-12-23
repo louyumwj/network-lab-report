@@ -1,0 +1,4 @@
+interface:
+  display_name: "计算机网络实验报告"
+  short_description: "完成网络实验真实抓包、协议分析、报告排版与提交包核验"
+  default_prompt: "使用 $network-lab-report，按附件完成这次计算机网络实验，保留真实抓包并生成报告和提交包。"
